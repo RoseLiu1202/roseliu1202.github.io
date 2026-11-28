@@ -361,3 +361,5 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
 /* dropdown: no box (v6) */
 .nav-menu { background: rgba(0,0,0,.92); border: 0; box-shadow: none; padding: 4px 0; }
 .nav-drop-btn:focus:not(:focus-visible) { outline: none; }
+/* editorial publication label (v7) */
+.ed-pub { display: inline-block; margin-left: 12px; font-size: 14px; font-weight: 400; color: var(--dim); }
