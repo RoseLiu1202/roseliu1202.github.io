@@ -390,7 +390,7 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
 
 /* ---------- Publications (v8) ---------- */
 .pubs-page { max-width: 1060px; padding: 0 40px 0; }
-.pubs-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; padding-top: 56px; }
+.pubs-head { display: flex; justify-content: space-between; align-items: center; gap: 32px; padding-top: 56px; }
 .pubs-head h1 { font-size: 32px; font-weight: 500; }
 .pubs-head p { margin-top: 14px; font-size: 18px; color: #d9d9d9; }
 .scholar-btn { flex: none; display: inline-flex; align-items: center; gap: 10px; padding: 11px 20px; border: 1px solid #555; border-radius: 999px; font-size: 15px; transition: background .2s, color .2s, border-color .2s; }
@@ -432,3 +432,4 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
   .pub-thumb { max-width: 320px; }
   .pub-thumb-blank { display: none; }
 }
+.pubs-page { padding-bottom: 120px; }
