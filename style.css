@@ -433,3 +433,8 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
   .pub-thumb-blank { display: none; }
 }
 .pubs-page { padding-bottom: 120px; }
+/* publications: text-only list, one rule between years (v9) */
+.pub { display: block; border-bottom: 0; padding: 0 0 36px; }
+.pub-year { border-bottom: 0; padding-bottom: 0; margin: 0 0 24px; }
+.pubs + .pub-year { border-top: 1px solid var(--line); padding-top: 40px; margin-top: 8px; }
+.pubs-head { margin-bottom: 56px; }
