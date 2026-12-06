@@ -64,3 +64,11 @@
     if (e.key === 'ArrowRight') show(i + 1);
   });
 })();
+
+/* Home: solidify the header once the page scrolls past the top of the video */
+(() => {
+  if (!document.body.classList.contains('home')) return;
+  const onScroll = () => document.body.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+})();

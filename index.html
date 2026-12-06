@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rose Liu — Research</title>
-  <meta name="description" content="Rose Liu — research on human-AI interaction, art, and experiments.">
+  <title>Rose Liu</title>
+  <meta name="description" content="Rose Liu — researcher and artist working on human-AI interaction, performance, sound, film, and photography.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
 </head>
-<body>
+<body class="home">
   <header class="site-header">
     <a class="name" href="./">Rose Liu</a>
     <nav class="site-nav">
-      <a href="./" class="current">Research</a>
+      <a href="publications/">Publications</a>
       <div class="nav-drop">
         <button class="nav-drop-btn" aria-haspopup="true" aria-expanded="false">Art</button>
         <div class="nav-menu">
@@ -29,54 +29,26 @@
   </header>
 
   <main>
-    <video class="hero" src="assets/hero.mp4" poster="assets/hero-poster.png"
-           autoplay muted loop playsinline></video>
-
-    <section class="page-intro">
-      <h1>Research</h1>
-      <p>How people think, learn, and make sense of themselves alongside AI.</p>
+    <section class="home-hero">
+      <video src="assets/hero.mp4" poster="assets/hero-poster.png" autoplay muted loop playsinline aria-hidden="true"></video>
+      <div class="home-hero-text">
+        <h1>Rose Liu</h1>
+        <p>Researcher &amp; artist. How people think, learn, and make sense of themselves alongside AI.</p>
+      </div>
+      <a class="scroll-cue" href="#intro" aria-label="Scroll down">&#8595;</a>
     </section>
 
-    <div class="grid">
-      <div class="card">
-        <video class="media" src="assets/mode-switching.mp4" autoplay muted loop playsinline></video>
-        <h3>Understanding Mode Switching in Human-AI Collaboration</h3>
-        <p>Predictive Modeling of Human Decisions in AI-Collaborative Chess</p>
-      </div>
-    </div>
+    <section class="home-intro" id="intro">
+      <p>I'm a graduate student at the University of Chicago (MAPSS, Comparative Human Development) and a researcher at NTU Singapore's SWEET Lab. My research looks at AI feedback in learning, people's experiences with AI companions, and how AI reshapes self-understanding. Alongside it I make performance, sound, film, and photography.</p>
+    </section>
 
-    <h2 class="section-label">Ongoing</h2>
-    <div class="list">
-      <div class="list-item">
-        <span class="tag">Empirical study</span>
-        <div>
-          <h3>AI Feedback in Learning</h3>
-          <p>How the tone and detail of AI-generated feedback shape how people learn. SWEET Lab, NTU Singapore.</p>
-        </div>
-      </div>
-      <div class="list-item">
-        <span class="tag">Qualitative study</span>
-        <div>
-          <h3>Distressing Experiences with AI Companions</h3>
-          <p>Interviews with users about when AI companion products go wrong.</p>
-        </div>
-      </div>
-      <div class="list-item">
-        <span class="tag">Study</span>
-        <div>
-          <h3>AI, Identity, and Meaning in Emerging Adulthood</h3>
-          <p>Why college students turn to AI to explore identity and purpose, and what it does to their well-being.</p>
-        </div>
-      </div>
-      <div class="list-item">
-        <span class="tag">Theory</span>
-        <div>
-          <h3>Existential Augmentation</h3>
-          <p>A framework for how AI reshapes self-concept and interpretive agency.</p>
-        </div>
-      </div>
-    </div>
+    <nav class="home-links" aria-label="Sections">
+      <a href="publications/"><span>01</span><h2>Publications</h2><p>Papers, preprints, and ongoing research</p></a>
+      <a href="works/"><span>02</span><h2>Art</h2><p>Film, sound, photography, and editorials</p></a>
+      <a href="experiments/"><span>03</span><h2>Experiments</h2><p>Prototypes and design projects</p></a>
+      <a href="about/"><span>04</span><h2>About</h2><p>Background, journey, and contact</p></a>
+    </nav>
   </main>
-  <script src="site.js?v=5"></script>
+  <script src="site.js?v=6"></script>
 </body>
 </html>
