@@ -438,3 +438,16 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
 .pub-year { border-bottom: 0; padding-bottom: 0; margin: 0 0 24px; }
 .pubs + .pub-year { border-top: 1px solid var(--line); padding-top: 40px; margin-top: 8px; }
 .pubs-head { margin-bottom: 56px; }
+
+/* ---------- Epigraph (Film & Sound) ---------- */
+.epigraph-intro { max-width: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 53px; align-items: start; }
+.epigraph { margin: 5px 0 0; max-width: 500px; }
+.epigraph blockquote { margin: 0; font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-weight: 400; font-size: 27px; line-height: 1.4; color: #ececec; text-indent: -0.36em; text-wrap: pretty; }
+.epigraph figcaption { margin-top: 20px; font-size: 13px; letter-spacing: .02em; color: #969696; }
+.epigraph-intro + .works-grid { padding-top: 96px; }
+@media (max-width: 760px) {
+  .epigraph-intro { display: block; }
+  .epigraph { margin-top: 28px; }
+  .epigraph blockquote { font-size: 23px; }
+  .epigraph-intro + .works-grid { padding-top: 64px; }
+}
