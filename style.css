@@ -455,29 +455,30 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
 /* last dropdown opens leftward so it stays on screen */
 .nav-drop-end .nav-menu { left: auto; right: -16px; }
 
-/* ---------- Collection of Inspirations (masonry) ---------- */
-.pins { columns: 3; column-gap: 24px; padding: 56px 40px 120px; }
-.pin { display: block; break-inside: avoid; margin: 0 0 24px; background: #fff; color: #111; }
+/* ---------- Collection of Inspirations (masonry) ----------
+   Card look: change the last number in --card for more or less transparency. */
+.pins { --card: rgba(255,255,255,.85); --gap: 20px; --cols: 4; columns: var(--cols); column-gap: var(--gap); padding: 56px 40px 120px; }
+.pins.ready { columns: auto; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); grid-auto-rows: 1px; grid-auto-flow: dense; align-items: start; }
+.pin { display: block; break-inside: avoid; margin: 0 0 var(--gap); background: var(--card); color: #111; border-radius: 18px; overflow: hidden; }
+.pins.ready .pin { margin: 0; }
 .pin img { width: 100%; height: auto; }
-.pin figcaption { padding: 14px 24px 18px; font-size: 13px; color: #5c5c5c; }
-.pin figcaption strong { display: block; font-size: 15px; font-weight: 500; color: #111; }
-.pin-quote blockquote { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 23px; line-height: 1.4; color: #1c1c1c; text-wrap: pretty; }
-.pin-quote { padding: 26px 24px 24px; }
-.pin-quote figcaption { margin-top: 18px; padding: 0; }
-.pin-work { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 220px; padding: 24px; transition: background .2s; }
-.pin-work.tall { min-height: 320px; }
-.pin-work:hover { background: #e8e8e8; }
+.pin figcaption { padding: 12px 16px 14px; font-size: 12px; line-height: 1.45; color: #444; }
+.pin figcaption strong { display: block; font-size: 14px; font-weight: 500; color: #111; }
+.pin-quote { padding: 20px 18px 18px; }
+.pin-quote blockquote { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 18px; line-height: 1.38; color: #111; text-wrap: pretty; }
+.pin-quote figcaption { margin-top: 14px; padding: 0; }
+.pin-work { display: flex; flex-direction: column; justify-content: space-between; gap: 32px; min-height: 160px; padding: 18px; transition: background .2s; }
+.pin-work:hover { background: #fff; }
 .pin-work:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-.pin-work h2 { font-size: 26px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
-.pin-work p { font-size: 13px; color: #5c5c5c; }
-.pin-note { margin-top: 8px; font-size: 14px; color: #444; }
-@media (max-width: 1000px) { .pins { columns: 2; } }
+.pin-work h2 { font-size: 20px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
+.pin-work p { font-size: 12px; color: #444; }
+.pin-note { margin-top: 8px; font-size: 13px; color: #333; }
+@media (max-width: 1000px) { .pins { --cols: 3; } }
 @media (max-width: 760px) {
   .nav-drop-end .nav-menu { left: auto; right: -12px; }
-  .pins { columns: 1; padding: 36px 20px 80px; }
-  .pin { margin-bottom: 20px; }
-  .pin-work, .pin-work.tall { min-height: 200px; }
+  .pins { --cols: 2; --gap: 14px; padding: 36px 20px 80px; }
 }
+@media (max-width: 520px) { .pins { --cols: 1; } }
 
 /* keep dropdown arrows beside their labels on phones */
 .nav-drop-btn { white-space: nowrap; }

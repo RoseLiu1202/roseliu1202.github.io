@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=14">
+  <link rel="stylesheet" href="../style.css?v=15">
 </head>
 <body>
   <header class="site-header">
@@ -82,6 +82,21 @@
       </figure>
     </div>
   </main>
+  <script>
+    // Masonry: fill left to right, newest first, each card at its natural height
+    (() => {
+      const box = document.querySelector('.pins');
+      const pins = [...box.children];
+      const fit = () => {
+        const gap = parseFloat(getComputedStyle(box).columnGap) || 0;
+        pins.forEach(p => { p.style.gridRowEnd = 'span ' + Math.ceil(p.getBoundingClientRect().height + gap); });
+      };
+      box.classList.add('ready');
+      const ro = new ResizeObserver(fit);
+      pins.forEach(p => ro.observe(p));
+      fit();
+    })();
+  </script>
   <script src="../site.js?v=7"></script>
 </body>
 </html>
