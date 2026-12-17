@@ -49,8 +49,8 @@
 
   items.forEach((it, n) => {
     it.tabIndex = 0;
-    it.addEventListener('click', () => open(n));
-    it.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(n); } });
+    it.addEventListener('click', e => { if (!e.target.closest('a')) open(n); });
+    it.addEventListener('keydown', e => { if (e.target.closest('a')) return; if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(n); } });
   });
   lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lb-close')) close(); });
   lb.querySelector('.lb-prev').addEventListener('click', e => { e.stopPropagation(); show(i - 1); });
