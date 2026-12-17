@@ -455,30 +455,26 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
 /* last dropdown opens leftward so it stays on screen */
 .nav-drop-end .nav-menu { left: auto; right: -16px; }
 
-/* ---------- Light page ---------- */
-.light { --bg: #fff; --fg: #111; --muted: #555; --dim: #767676; --line: #e4e4e4; }
-.light .site-header { background: rgba(255,255,255,.82); }
-.light .nav-menu { background: #fff; box-shadow: 0 0 0 1px var(--line); }
-
 /* ---------- Collection of Inspirations (masonry) ---------- */
-.pins { columns: 3; column-gap: 40px; padding: 56px 40px 120px; }
-.pin { display: block; break-inside: avoid; margin: 0 0 48px; }
+.pins { columns: 3; column-gap: 24px; padding: 56px 40px 120px; }
+.pin { display: block; break-inside: avoid; margin: 0 0 24px; background: #fff; color: #111; }
 .pin img { width: 100%; height: auto; }
-.pin figcaption { margin-top: 12px; font-size: 13px; color: var(--dim); }
-.pin figcaption strong { display: block; font-size: 15px; font-weight: 500; color: var(--fg); }
+.pin figcaption { padding: 14px 24px 18px; font-size: 13px; color: #5c5c5c; }
+.pin figcaption strong { display: block; font-size: 15px; font-weight: 500; color: #111; }
 .pin-quote blockquote { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; font-size: 23px; line-height: 1.4; color: #1c1c1c; text-wrap: pretty; }
-.pin-quote figcaption { margin-top: 14px; }
-.pin-work { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 220px; padding: 22px; background: #f3f3f3; transition: background .2s; }
+.pin-quote { padding: 26px 24px 24px; }
+.pin-quote figcaption { margin-top: 18px; padding: 0; }
+.pin-work { display: flex; flex-direction: column; justify-content: space-between; gap: 40px; min-height: 220px; padding: 24px; transition: background .2s; }
 .pin-work.tall { min-height: 320px; }
-.pin-work:hover { background: #e9e9e9; }
-.pin-work:focus-visible { outline: 2px solid #111; outline-offset: 3px; }
+.pin-work:hover { background: #e8e8e8; }
+.pin-work:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 .pin-work h2 { font-size: 26px; font-weight: 400; line-height: 1.2; letter-spacing: -.01em; text-wrap: balance; }
 .pin-work p { font-size: 13px; color: #5c5c5c; }
-.pin-note { margin-top: 8px; font-size: 14px; color: var(--muted); }
-@media (max-width: 1000px) { .pins { columns: 2; column-gap: 32px; } }
+.pin-note { margin-top: 8px; font-size: 14px; color: #444; }
+@media (max-width: 1000px) { .pins { columns: 2; } }
 @media (max-width: 760px) {
   .nav-drop-end .nav-menu { left: auto; right: -12px; }
   .pins { columns: 1; padding: 36px 20px 80px; }
-  .pin { margin-bottom: 36px; }
+  .pin { margin-bottom: 20px; }
   .pin-work, .pin-work.tall { min-height: 200px; }
 }
