@@ -495,3 +495,5 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
 @media (max-width: 420px) { .site-nav { gap: 14px; font-size: 15px; } .nav-drop-btn::after { margin-left: 5px; } }
 
 .pin figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.pin figcaption .pin-link { text-decoration: underline; text-decoration-color: rgba(255,255,255,.45); text-underline-offset: 3px; }
+.pin figcaption .pin-link:hover { color: #fff; text-decoration-color: #fff; }

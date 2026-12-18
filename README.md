@@ -8,7 +8,7 @@ publications/          Publications (citation list, Google Scholar button) + ong
 art/index.html         Art
 experiments/index.html Experiments (FitAlign, Next Step, Hybrid Body, WoGO)
 about/index.html       About + contact
-inspirations/          Collection of Inspirations (masonry grid; copy-paste templates are in a comment in the file)
+inspirations/          Collection of Inspirations and Wonders (masonry grid; copy-paste templates are in a comment in the file)
 fitalignar/index.html  FitAlign AR case study (keeps the old /fitalignar URL)
 style.css              all styles
 assets/                images and videos
