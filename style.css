@@ -497,3 +497,5 @@ a.card:hover .media { opacity: 0.85; transition: opacity 0.2s; }
 .pin figcaption a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .pin figcaption .pin-link { text-decoration: underline; text-decoration-color: rgba(255,255,255,.45); text-underline-offset: 3px; }
 .pin figcaption .pin-link:hover { color: #fff; text-decoration-color: #fff; }
+.pin-quote blockquote p { margin: 0; }
+.pin-quote blockquote p + p { margin-top: .8em; }
